@@ -1,15 +1,25 @@
 # Scheme
-![](https://i.imgur.com/f3j82AR.jpg)
+![](https://i.imgur.com/Var2f9T.jpg)
+
+# Pages
+| Pages        | Description                                         |
+| ------------ | --------------------------------------------------- |
+| /index       | Основная страница                                   |
+| /hex_view    | Страница для отображения кода клиента в HEX-формате |
+| /solutions   | Страница с таблицей решений                         |
+| /solution/id | Страница конкретного решения                        |
+| /admin_tasks | Страница с задачи в системе (для админов)           |
+| /admin_view  | Страница с информацией о системе (процессы/нагрузка)|
 
 # Routes
 | Route     | Description                                         |
 | --------- | --------------------------------------------------- |
-| /index    | Основная страница                                   |
-| /hex_view | Страница для отображения кода клиента в HEX-формате |
 | /compile  | Роут для компиляции кода клиента                    |
 | /run_code | Роут для запуска кода клиента                       |
 | /debug    | Роут для отладки кода клиента                       |
 | /check    | Роут для проверки выполнения кода клиента           |
+| /index    | Основная страница                                   |
+| /hex_view | Страница для отображения кода клиента в HEX-формате |
 
 # DB models
 - Коллекция processes
@@ -29,6 +39,8 @@
   _id: ObjectID,
   course: String, 
   condition: String, 
+  created: Datetime,
+  changed: Datetime
   parameters: Object
 }
 ```
@@ -40,6 +52,16 @@
     datetime: Datetime,
     feedback: String,
     task: DbRef(tasks),
-    LTI_data: Object
+    LTI_session: DbRef(LTI_sessions)
+}
+```
+------
+- Коллекция LTI_sessions
+```
+{
+  _id: String,
+  datetime: Datetime,
+  tasks: Object,
+  role: Enum
 }
 ```
