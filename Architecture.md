@@ -65,3 +65,8 @@
   role: Enum
 }
 ```
+
+
+# Managers
+## Класс для управления компиляцией/запуском/отладкой
+![](https://i.imgur.com/NSYswa0.jpg)
