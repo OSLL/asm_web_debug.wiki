@@ -22,6 +22,20 @@
 | /hex_view | Страница для отображения кода клиента в HEX-формате |
 
 # DB models
+
+## For implementing
+- Codes - коллекция для хранения (и восстановления) пользовательского кода
+```json5
+{
+    _id: String,                   // uuid из url `/<uid>`
+    created: Datetime,             // время создания документа
+    last_update:  Datetime,        // время последнего обновления (сохранения кода)
+    code: String,                  // текст пользовательского кода
+    breakpoints: List(Int),        // список точек останова 
+    lti_user: DBRef(LTI_sessions)  // на будущее для закрепления за конкретным пользователем
+}
+```
+## Not started
 - Коллекция processes
 ```
 {
