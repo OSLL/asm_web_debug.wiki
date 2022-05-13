@@ -54,37 +54,8 @@
   course: String, 
   condition: String, 
   created: Datetime,
-  changed: Datetime
-  parameters: Map(parameters)
-}
-```
--------
-- Словарь parameters
-```
-{
-  output: String,
-  regitstry: registry
-}
-```
--------
-- Коллекция registry
-```
-{
-  eax: String,
-  ebx: String,
-  ecx: String,
-  edx: String,
-  ebx: String,
-  esi: String,
-  edi: String,
-  edlags: String,
-  eip: String,
-  cs: String,
-  ds: String,
-  es: String,
-  fs: String,
-  gs: String,
-  ss: String
+  changed: Datetime,
+  parameters: Object
 }
 ```
 -------
@@ -98,7 +69,7 @@
     LTI_session: DbRef(LTI_sessions)
 }
 ```
-------
+-------
 - Коллекция LTI_sessions
 ```
 {
