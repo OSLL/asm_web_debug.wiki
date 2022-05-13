@@ -55,7 +55,29 @@
   condition: String, 
   created: Datetime,
   changed: Datetime
-  parameters: Object
+  parameters: Map(parameters)
+}
+```
+-------
+- Словарь: parameters
+```
+{
+  output: String,
+  regitstry: {
+       eax: String,
+       ebx: String,
+       ecx: String,
+       edx: String,
+       ebx: String,
+       esi: String,
+       edi: String,
+       edlags: String,
+       eip: String,
+       cs: String,
+       cs: String,
+       cs: String,
+       cs: String,
+  }
 }
 ```
 -------
