@@ -62,11 +62,11 @@
 - Коллекция solutions
 ```
 {
-    _id: ObjectID,
-    datetime: Datetime,
-    feedback: String,
-    task: DbRef(tasks),
-    LTI_session: DbRef(LTI_sessions)
+  _id: ObjectID,
+  datetime: Datetime,
+  feedback: String,
+  task: DbRef(tasks),
+  LTI_session: DbRef(LTI_sessions)
 }
 ```
 -------
