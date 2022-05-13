@@ -59,25 +59,32 @@
 }
 ```
 -------
-- Словарь: parameters
+- Словарь parameters
 ```
 {
   output: String,
-  regitstry: {
-       eax: String,
-       ebx: String,
-       ecx: String,
-       edx: String,
-       ebx: String,
-       esi: String,
-       edi: String,
-       edlags: String,
-       eip: String,
-       cs: String,
-       cs: String,
-       cs: String,
-       cs: String,
-  }
+  regitstry: registry
+}
+```
+-------
+- Коллекция registry
+```
+{
+  eax: String,
+  ebx: String,
+  ecx: String,
+  edx: String,
+  ebx: String,
+  esi: String,
+  edi: String,
+  edlags: String,
+  eip: String,
+  cs: String,
+  ds: String,
+  es: String,
+  fs: String,
+  gs: String,
+  ss: String
 }
 ```
 -------
